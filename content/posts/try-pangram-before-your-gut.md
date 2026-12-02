@@ -40,3 +40,7 @@ That last one matters most for a PI. If a student had an LLM "fix the grammar" a
 ## For now
 
 Pangram is the best one right now, and that could easily change. So bookmark it, use it when something actually feels off, and check back on the audits in a year. Personally, I'd much rather have a tool with published error rates than a reviewer squinting at em dashes.
+
+## Related posts
+
+- [Let them prepare with AI, then test in the room]({{< relref "prepare-with-ai-test-in-the-room.md" >}})
