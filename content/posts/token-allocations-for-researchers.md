@@ -39,3 +39,4 @@ Ask me again in a year to see how this one aged!
 - [Your LLM Loop Is a Batch Job]({{< relref "your-llm-loop-is-a-batch-job.md" >}})
 - [What Does a GPU-Hour Actually Measure?]({{< relref "what-does-a-gpu-hour-actually-measure.md" >}})
 - [Your research isn't Navier–Stokes]({{< relref "your-research-isnt-navier-stokes.md" >}})
+- [A Canadian model doesn't mean your data stays in Canada]({{< relref "canadian-model-vs-canadian-data.md" >}})
