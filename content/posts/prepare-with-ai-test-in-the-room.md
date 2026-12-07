@@ -31,7 +31,7 @@ It also takes the bad cop job off the instructor. Nobody has to figure out wheth
 
 ## Outside CS
 
-Nothing here depends on code. The shape is "prepare, then perform".
+Nothing here depends on code. The shape is "force preparation, then perform".
 
 - Essay courses, with three questions out a week early and one drawn in seminar, written in a fixed time by hand or on a locked-down machine with sources allowed
 - Lab sciences, with a few experimental design or analysis problems posted ahead and one worked through in person with the raw data
